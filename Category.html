@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopDemo - Categories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"><a href="home.html">ShopDemo</a></div>
+    <div class="search">
+      <input id="filterInput" placeholder="Filter by name" oninput="renderProducts('All', this.value)" />
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="cart.html">Cart <span id="cartCount" class="cart-counter">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>All Products</h2>
+    <div class="grid" id="categoryGrid"></div>
+  </main>
+
+  <footer>Built for demo • Not a real store</footer>
+  <script src="script.js"></script>
+  <script>renderProducts('All'); updateCartCount();</script>
+</body>
+</html>

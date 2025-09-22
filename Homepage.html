@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopDemo - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"><a href="home.html">ShopDemo</a></div>
+    <div class="search">
+      <input id="searchInput" placeholder="Search products" />
+      <button onclick="doSearch()">Search</button>
+    </div>
+    <nav>
+      <a href="category.html">Categories</a>
+      <a href="cart.html">Cart <span id="cartCount" class="cart-counter">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="left">
+        <h1>Welcome to ShopDemo</h1>
+        <p>Browse categories, add items to your cart, and explore deals.</p>
+        <div class="cta"><a href="category.html"><button>Shop Now</button></a></div>
+      </div>
+      <div class="right">
+        <img src="https://via.placeholder.com/240x140" alt="hero" />
+      </div>
+    </section>
+
+    <h3>Recommended for you</h3>
+    <div class="grid" id="productGrid"></div>
+  </main>
+
+  <footer>Built for demo • Not a real store</footer>
+  <script src="script.js"></script>
+  <script>renderProducts('All'); updateCartCount();</script>
+</body>
+</html>

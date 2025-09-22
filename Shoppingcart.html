@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopDemo - Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"><a href="home.html">ShopDemo</a></div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="category.html">Categories</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Your Shopping Cart</h2>
+    <div id="emptyCart" class="muted">Your cart is empty</div>
+    <div class="cart-list" id="cartList"></div>
+    <div id="cartTotal" style="display:none">
+      <div class="total-box">
+        <div>
+          <div style="font-weight:700">Order Summary</div>
+          <div id="cartItemsCount" class="muted"></div>
+        </div>
+        <div>
+          <div id="cartTotalPrice" style="font-size:18px;font-weight:700">₹0</div>
+          <button onclick="checkout()" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>Built for demo • Not a real store</footer>
+  <script src="script.js"></script>
+  <script>renderCart(); updateCartCount();</script>
+</body>
+</html>
